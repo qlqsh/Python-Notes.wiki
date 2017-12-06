@@ -19,12 +19,11 @@ body -> <body><h1>我也是标题</h1><div>分区</div></body>
     h1 -> <h1>我也是标题</h1>
     div -> <div>分区</div>
 ```
-
-`bsObj.h1` 访问HTML里的`<h1>...</h1>`。
-
+`bsObj.h1`、`bsObj.html.body.h1`、`bsObj.body.h1`、`bsObj.html.h1` 都是访问HTML里的`<h1>...</h1>`。
 
 ## 异常
 
 * `AttributeError` 标签不存在异常。
 
 ## 实例
+[标签方式获取HTML内容](https://github.com/qlqsh/Python-Notes/blob/master/BeautifulSoup/example_1.py)
