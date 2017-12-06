@@ -1,3 +1,12 @@
-HTML、XML解析库。
+HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文）](http://beautifulsoup.readthedocs.io/zh_CN/latest/#tag)
 
-# find()
+使用：`bsObj = BeautifulSoup(HTML内容, "html.parser")`。4个解析器：
+* `html.parser` Python标准库
+* `lxml`        lxml HTML 解析器
+* `lxml-xml`    lxml XML 解析器
+* `html5lib`    html5lib
+
+# 通过节点的方式访问
+
+BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节点都是Python对象。
+
