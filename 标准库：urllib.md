@@ -2,7 +2,7 @@
 
 ## urlopen(url, data=None, timeout=<object object at 0x10047a210>, *, cafile=None, capath=None, cadefault=False, context=None)
 
-from urllib.request import urlopen
+使用`from urllib.request import urlopen`。
 
 ### 参数
 
@@ -18,5 +18,9 @@ from urllib.request import urlopen
 * `getcode()` 返回响应后，HTTP状态吗。
 
 ### 异常
+
+2种异常：
+* 网页在服务器上不存在（或者获取页面的时候出现错误）。
+* 服务器不存在。
 
 * `HTTPError`
