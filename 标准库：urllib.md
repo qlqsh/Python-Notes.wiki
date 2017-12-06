@@ -2,17 +2,21 @@
 
 ## urlopen(url, data=None, timeout=<object object at 0x10047a210>, *, cafile=None, capath=None, cadefault=False, context=None)
 
+from urllib.request import urlopen
+
 ### 参数
 
-- `url`
-- `data`
-- `timeout`
+- `url` 请求的URL地址。可以是字符串，也可以是Request对象。
+- `data` 额外（附加）数据。
+- `timeout` 超时时间。仅针对http、https、ftp有效。
 
 ### 返回
 
-* `read()`
-* `geturl()`
-* `info()`
-* `getcode()`
+* `read()` 返回的HTML内容。
+* `geturl()` 返回一个资源索引的URL，通常重定向后的URL照样能得到。
+* `info()` 返回页面的元信息，如头信息。
+* `getcode()` 返回响应后，HTTP状态吗。
 
 ### 异常
+
+* `HTTPError`
