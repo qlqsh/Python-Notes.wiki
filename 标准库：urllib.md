@@ -10,6 +10,11 @@
 - `data` 额外（附加）数据。
 - `timeout` 超时时间。仅针对http、https、ftp有效。
 
+#### 不常用
+- `cafile`
+- `capath`
+- `cadefault`
+- `context`
 
 ### 返回
 
