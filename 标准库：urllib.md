@@ -30,4 +30,4 @@
 
 ### 实例
 
-[urllib实例1](https://github.com/qlqsh/Python-Notes/blob/master/urllib/example_1.py)
+[urlopen实例](https://github.com/qlqsh/Python-Notes/blob/master/urllib/example_1.py)
