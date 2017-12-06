@@ -1,5 +1,7 @@
 HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文）](http://beautifulsoup.readthedocs.io/zh_CN/latest/#tag)
 
+> `from bs4 import BeautifulSoup`
+
 使用：`bsObj = BeautifulSoup(HTML内容, "html.parser")`。4个解析器：
 * `html.parser` Python标准库
 * `lxml`        lxml HTML 解析器
