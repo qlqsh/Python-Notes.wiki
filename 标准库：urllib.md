@@ -2,13 +2,14 @@
 
 ## urlopen(url, data=None, timeout=<object object at 0x10047a210>, *, cafile=None, capath=None, cadefault=False, context=None)
 
-使用`from urllib.request import urlopen`导入功能。
+> `from urllib.request import urlopen`
 
 ### 参数
 
 - `url` 请求的URL地址。可以是字符串，也可以是Request对象。
 - `data` 额外（附加）数据。
 - `timeout` 超时时间。仅针对http、https、ftp有效。
+
 
 ### 返回
 
