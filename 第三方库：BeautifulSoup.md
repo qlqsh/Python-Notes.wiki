@@ -10,13 +10,7 @@ HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文
 
 BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节点都是Python对象。
 
-假定HTML内容
-    html -\> <html><head><title>标题</title></head><body><h1>我也是标题</h1><div>分区</div></body></html>
-        head -\> <head><title>标题</title></head>
-            title -\> <title>标题</title>
-    body -\> <body><h1>我也是标题</h1><div>分区</div></body>
-        h1 -\> <h1>我也是标题</h1>
-        div -\> <div>分区</div>
+
 `bsObj.h1` 访问HTML里的<h1>...</h1>。
 
 
