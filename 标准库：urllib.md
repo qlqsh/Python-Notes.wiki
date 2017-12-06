@@ -4,15 +4,15 @@
 
 ### 参数
 
-- url
-- data
-- timeout
+- `url`
+- `data`
+- `timeout`
 
 ### 返回
 
-* read()
-* geturl()
-* info()
-* getcode()
+* `read()`
+* `geturl()`
+* `info()`
+* `getcode()`
 
 ### 异常
