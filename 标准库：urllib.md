@@ -26,4 +26,8 @@
 ### 异常
 
 * `HTTPError` 网页在服务器上不存在（或者获取页面的时候出现错误）。比如：404、500。
-* 服务器不存在。`urlopen`返回一个None对象。
+* `URLError`  服务器不存在。比如：主机地址错误。
+
+### 实例
+
+[urllib实例1](https://github.com/qlqsh/Python-Notes/blob/master/urllib/example_1.py)
