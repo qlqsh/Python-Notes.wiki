@@ -35,3 +35,20 @@ body -> <body><h1>我也是标题</h1><div>分区</div></body>
 
 ## 实例
 [标签方式获取HTML内容](https://github.com/qlqsh/Python-Notes/blob/master/BeautifulSoup/example_1.py)
+
+## find(tag, attributes, recursive, text, keywords)
+## findAll(tag, attributes, recursive, text, limit, keywords)
+### 参数
+
+- `tag`
+- `attributes`
+
+#### 不常用
+- `recursive`
+- `text`
+- `limit`
+- `keywords`
+
+### 返回
+### 异常
+### 实例
