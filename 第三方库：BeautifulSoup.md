@@ -23,21 +23,23 @@ HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文
 * `find()` 返回一个标签（Tag）对象。
 * `findAll()` 返回一组标签对象。
 
-# 通过`.`的方式访问
+## 通过`.`的方式访问
 
-BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节点都是Python对象。
+BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节点都是Python对象。可以通过`.`获取指定标签对象。
 
 `bsObj.h1`、`bsObj.html.body.h1`、`bsObj.body.h1`、`bsObj.html.h1` 都是访问HTML里的`<h1>...</h1>`。
 
-## 异常
+### 异常
 
 * `AttributeError` 标签不存在异常。
 
-## 实例
-[标签方式获取HTML内容](https://github.com/qlqsh/Python-Notes/blob/master/BeautifulSoup/example_1.py)
+### 实例
+[`.`方式获取HTML内容](https://github.com/qlqsh/Python-Notes/blob/master/BeautifulSoup/example_1.py)
 
-## find(tag, attributes, recursive, text, keywords)
-## findAll(tag, attributes, recursive, text, limit, keywords)
+## find(tag, attributes, recursive, text, keywords)和findAll(tag, attributes, recursive, text, limit, keywords)
+
+通过查找的方式获取第1个（find）或1组（findAll）标签对象。
+
 ### 参数
 
 - `tag` 标签对象。可以是单个标签，也可以是标签组。例：`findAll("h1")`、`findAll({"h1", "h2"})`
@@ -49,6 +51,8 @@ BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节
 > - `limit` 仅作用于`findAll`。`find`相当于`findAll`的`limit`等于1。
 > - `keywords` 关键字。可以用来过滤标签。*一般用不上*。
 
-### 返回
 ### 异常
+
+* `AttributeError` 标签不存在异常。
+
 ### 实例
