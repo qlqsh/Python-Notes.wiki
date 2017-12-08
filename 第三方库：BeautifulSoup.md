@@ -8,6 +8,12 @@ HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文
 * `lxml-xml`    lxml XML 解析器
 * `html5lib`    html5lib
 
+# 常用方法
+
+* `.` 通过`.tag`方式，访问标签对象，返回一个标签（Tag）对象。
+* `find()` 返回一个标签（Tag）对象。
+* `findAll()` 返回一组标签对象。
+
 # 通过标签的方式访问
 
 BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节点都是Python对象。
