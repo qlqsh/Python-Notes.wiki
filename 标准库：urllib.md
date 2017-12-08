@@ -6,7 +6,6 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 
 - [urlopen()](#mark)
 
-<div id="mark"></div>
 ## urlopen(url, data=None, timeout=<object object at 0x10047a210>, *, cafile=None, capath=None, cadefault=False, context=None)
 
 ### 参数
@@ -28,7 +27,7 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 * `info()`    返回页面的元信息，如头信息。
 * `getcode()` 返回响应后，HTTP状态吗。
 
-### 异常
+### 异常<div id="mark"></div>
 
 * `HTTPError` 网页在服务器上不存在（或者获取页面的时候出现错误）。比如：404、500。
 * `URLError`  服务器不存在。比如：主机地址错误。
