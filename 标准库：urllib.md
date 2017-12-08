@@ -2,7 +2,9 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 
 # 常用方法
 
-## urlopen(url, data=None, timeout=<object object at 0x10047a210>, *, cafile=None, capath=None, cadefault=False, context=None)
+- [urlopen()}(#mark)
+
+## <div id="mark"></div>urlopen(url, data=None, timeout=<object object at 0x10047a210>, *, cafile=None, capath=None, cadefault=False, context=None)
 
 > `from urllib.request import urlopen`
 
