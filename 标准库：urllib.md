@@ -16,11 +16,11 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 - `data`    额外（附加）数据。
 - `timeout` 超时时间。仅针对http、https、ftp有效。
 
-#### 不常用
-- `cafile`    与`capath`都与“受信任的CA证书”相关。
-- `capath`
-- `cadefault` 无效参数。
-- `context`   描述了各种SSL选项的`ssl.SSLContext`实例。
+> #### 不常用
+> - `cafile`    与`capath`都与“受信任的CA证书”相关。
+> - `capath`
+> - `cadefault` 无效参数。
+> - `context`   描述了各种SSL选项的`ssl.SSLContext`实例。
 
 ### 返回
 
