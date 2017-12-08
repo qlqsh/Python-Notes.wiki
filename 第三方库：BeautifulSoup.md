@@ -8,25 +8,25 @@ HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文
 * `lxml-xml`    lxml XML 解析器
 * `html5lib`    html5lib
 
+# 常用对象
+
+* BeautifulSoup对象 整个HTML文档树对象。
+* 标签（Tag）对象 通过`.`、`find`、`findAll`等获得。
+
+> #### 不常用
+> * NavigableString 对象 用来表示标签里的文字，不是标签。
+> * Comment 对象 HTML注释标签。这样：<!-- 注释 -->
+
 # 常用方法
 
 * `.` 通过`.tag`方式，访问标签对象，返回一个标签（Tag）对象。
 * `find()` 返回一个标签（Tag）对象。
 * `findAll()` 返回一组标签对象。
 
-# 通过标签的方式访问
+# 通过`.`的方式访问
 
 BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节点都是Python对象。
 
-```html
-假定HTML内容
-html -> <html><head><title>标题</title></head><body><h1>我也是标题</h1><div>分区</div></body></html>
-    head -> <head><title>标题</title></head>
-        title -> <title>标题</title>
-body -> <body><h1>我也是标题</h1><div>分区</div></body>
-    h1 -> <h1>我也是标题</h1>
-    div -> <div>分区</div>
-```
 `bsObj.h1`、`bsObj.html.body.h1`、`bsObj.body.h1`、`bsObj.html.h1` 都是访问HTML里的`<h1>...</h1>`。
 
 ## 异常
