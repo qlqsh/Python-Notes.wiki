@@ -6,6 +6,8 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 
 - urlopen()
 
+# 方法细节
+
 ## urlopen(url, data=None, timeout=<object object at 0x10047a210>, *, cafile=None, capath=None, cadefault=False, context=None)
 
 ### 参数
