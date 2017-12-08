@@ -40,14 +40,14 @@ body -> <body><h1>我也是标题</h1><div>分区</div></body>
 ## findAll(tag, attributes, recursive, text, limit, keywords)
 ### 参数
 
-- `tag`
-- `attributes`
+- `tag` 标签对象。可以是单个标签，也可以是标签组。例：`findAll("h1")`、`findAll({"h1", "h2"})`
+- `attributes` 标签属性。例：`.findAll("span", {"class": {"green", "red"}})`
 
-#### 不常用
-- `recursive`
-- `text`
-- `limit`
-- `keywords`
+> #### 不常用
+> - `recursive` 布尔值。是否递归查找，默认是True。
+> - `text` 通过标签的文本内容查找。例：`find(text="文本")`。
+> - `limit` 仅作用于`findAll`。`find`相当于`findAll`的`limit`等于1。
+> - `keywords` 关键字。可以用来过滤标签。*一般用不上*。
 
 ### 返回
 ### 异常
