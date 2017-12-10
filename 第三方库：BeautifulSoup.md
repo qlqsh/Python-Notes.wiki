@@ -1,27 +1,20 @@
 HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文）](http://beautifulsoup.readthedocs.io/zh_CN/latest/#tag)
 
+> 常用
 > `from bs4 import BeautifulSoup`
-
-使用：`bsObj = BeautifulSoup(HTML内容, "html.parser")`。4个解析器：
-* `html.parser` Python标准库
-* `lxml`        lxml HTML 解析器
-* `lxml-xml`    lxml XML 解析器
-* `html5lib`    html5lib
-
-# 常用对象
-
-* BeautifulSoup对象 整个HTML文档树对象。
-* 标签（Tag）对象 通过`.`、`find`、`findAll`等获得。
-
-> #### 不常用
-> * NavigableString 对象 用来表示标签里的文字，不是标签。
-> * Comment 对象 HTML注释标签。这样：<!-- 注释 -->
+> `bsObj = BeautifulSoup(HTML内容, "html.parser")`。
 
 # 常用方法
-
-* `.` 通过`.tag`方式，访问标签对象，返回一个标签（Tag）对象。
+* `.` 通过`.`+`标签名称`方式，访问标签对象，返回一个标签（Tag）对象。
 * `find()` 返回一个标签（Tag）对象。
 * `findAll()` 返回一组标签对象。
+
+## 不常用
+> * `get_text()` 标签内容文字。
+> * `children` 子标签组。
+> * `descendants` 后代标签组。
+> * `next_siblings` 下一个兄弟标签。
+> * `parent` 父标签。
 
 ## 通过`.`的方式访问
 
@@ -56,3 +49,20 @@ BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节
 * `AttributeError` 标签不存在异常。
 
 ### 实例
+
+
+# 其它
+
+## 对象
+* BeautifulSoup对象 整个HTML文档树对象。
+* 标签（Tag）对象 通过`.`、`find`、`findAll`等获得。
+
+> #### 不常用
+> * NavigableString 对象 用来表示标签里的文字，不是标签。
+> * Comment 对象 HTML注释标签。这样：<!-- 注释 -->
+
+## 解析器
+* `html.parser` Python标准库
+* `lxml`        lxml HTML 解析器
+* `lxml-xml`    lxml XML 解析器
+* `html5lib`    html5lib
