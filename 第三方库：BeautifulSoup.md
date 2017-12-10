@@ -2,7 +2,7 @@ HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文
 
 > 1. 使用：
 > 2. `from bs4 import BeautifulSoup`
-> 3. `bsObj = BeautifulSoup(HTML内容, "html.parser")`。
+> 3. `bsObj = BeautifulSoup(HTML内容, "html.parser")`
 
 # 常用方法
 * `.` 通过`.`+`标签名称`方式，访问标签对象，返回一个标签（Tag）对象。
