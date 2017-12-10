@@ -11,6 +11,7 @@ HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文
 
 #### 不常用
 > * `get_text()` 标签内容文字。
+> * `attrs` 获取标签属性字典。
 > * `children` 子标签组。
 > * `descendants` 后代标签组。
 > * `next_siblings` 下一个兄弟标签。
