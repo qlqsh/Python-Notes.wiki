@@ -1,15 +1,15 @@
 HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文）](http://beautifulsoup.readthedocs.io/zh_CN/latest/#tag)
 
-> 常用
-> `from bs4 import BeautifulSoup`
-> `bsObj = BeautifulSoup(HTML内容, "html.parser")`。
+> 1. 使用：
+> 2. `from bs4 import BeautifulSoup`
+> 3. `bsObj = BeautifulSoup(HTML内容, "html.parser")`。
 
 # 常用方法
 * `.` 通过`.`+`标签名称`方式，访问标签对象，返回一个标签（Tag）对象。
 * `find()` 返回一个标签（Tag）对象。
 * `findAll()` 返回一组标签对象。
 
-## 不常用
+#### 不常用
 > * `get_text()` 标签内容文字。
 > * `children` 子标签组。
 > * `descendants` 后代标签组。
