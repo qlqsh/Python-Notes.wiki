@@ -24,6 +24,7 @@
 * WARNING
 * DEBUG
 * INFO
+
 日志5个等级（从高到低）：CRITICAL、ERROR、WARNING、DEBUG、INFO。设置为'ERROR'，则只显示'CRITICAL'和'ERROR'。其它同理。级别越低，显示的内容越多。
 
 在`setting.py`中设置日志等级。`LOG_LEVEL = 'ERROR'`。
