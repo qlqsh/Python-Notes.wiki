@@ -5,6 +5,7 @@ HTML、XML解析库。具体可以参考：[Beautiful Soup 4.4.0 文档（中文
 > 3. `bsObj = BeautifulSoup(HTML内容, "html.parser")`
 
 # 常用方法
+
 * `.` 通过`.`+`标签名称`方式，访问标签对象，返回一个标签（Tag）对象。
 * `find()` 返回一个标签（Tag）对象。
 * `findAll()` 返回一组标签对象。
@@ -28,6 +29,7 @@ BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节
 * `AttributeError` 标签不存在异常。
 
 ### 实例
+
 [`.`方式获取HTML内容](https://github.com/qlqsh/Python-Notes/blob/master/BeautifulSoup/example_1.py)
 
 ## find(tag, attributes, recursive, text, keywords)和findAll(tag, attributes, recursive, text, limit, keywords)
@@ -54,12 +56,11 @@ BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节
 * `bsObj.findAll('img', {'src': re.compile(r"img.*\.jpg")})` 使用正则表达式过滤。
 * `bsObj.findAll(lambda tag: len(tag.attrs) == 2)` 使用`lambda表达式`过滤。
 
-### 实例
-
 
 # 其它
 
 ## 对象
+
 * BeautifulSoup对象 整个HTML文档树对象。
 * 标签（Tag）对象 通过`.`、`find`、`findAll`等获得。
 
@@ -68,6 +69,7 @@ BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节
 > * Comment 对象 HTML注释标签。这样：<!-- 注释 -->
 
 ## 解析器
+
 * `html.parser` Python标准库
 * `lxml`        lxml HTML 解析器
 * `lxml-xml`    lxml XML 解析器
