@@ -49,6 +49,11 @@ BeautifulSoup将复杂HTML文档转换成一个复杂的树形结构，每个节
 
 * `AttributeError` 标签不存在异常。
 
+### 特殊用法
+
+* `bsObj.findAll('img', {'src': re.compile(r"img.*\.jpg")})` 使用正则表达式过滤。
+* `bsObj.findAll(lambda tag: len(tag.attrs) == 2)` 使用`lambda表达式`过滤。
+
 ### 实例
 
 
