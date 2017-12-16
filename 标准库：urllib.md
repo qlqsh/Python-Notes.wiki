@@ -41,9 +41,9 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 
 转义字符串。主要用于将URL中的特殊字符（比如：中文）转换为ASCII字符串。
 
+### 参数
+
 * `string` 需要转义的字符串。
 * `safe` 不参与转义的字符。比如：`/`、`:`等。
 * `encoding` 编码。默认`utf-8`。
 * `errors`
-
-### 参数
