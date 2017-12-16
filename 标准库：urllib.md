@@ -1,10 +1,9 @@
 Python 网络（HTTP、HTTPS、FTP等）处理库。
 
-> `from urllib.request import urlopen`
-
 # 常用方法
 
-- urlopen()
+- urllib.request.urlopen()
+- urllib.parse.quote()
 
 # 方法细节
 
