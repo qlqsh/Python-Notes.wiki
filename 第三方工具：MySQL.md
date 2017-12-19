@@ -1,5 +1,9 @@
 免费开源数据库。
 
+## SQL常用命令
+| 显示所有数据库 | 描述 |
+| 创建数据库    | 描述 |
+
 ## 安装MySQL
 * 确保brew最新：`brew doctor` 或 `brew update`
 * 安装mysql：`brew install mysql`
@@ -32,7 +36,7 @@
 7. 最后：
 > Reload privilege tables now? (Press y|Y for Yes, any other key for No) : y
 
-### 设置数据库、表支持Unicode字符。可**支持中文**。会增加数据库占用空间。
+### 设置数据库、表支持Unicode字符。可支持中文。会增加数据库占用空间。
     ALTER DATABASE scraping CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
     ALTER TABLE pages CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
     ALTER TABLE pages CHANGE title title VARCHAR(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
