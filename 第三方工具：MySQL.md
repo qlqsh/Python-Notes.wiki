@@ -5,6 +5,11 @@
 |---|---|
 | SHOW DATABASES | 显示所有数据库 |
 | CREATE DATABASE name | 建立数据库 |
+| USE name | 使用数据库 |
+| SHOW TABLES | 显示当前数据的所有表 |
+| CREATE TABLE name(参数) | 建立表 |
+| DROP TABLE name | 删除表 |
+
 
 ## 安装MySQL
 * 确保brew最新：`brew doctor` 或 `brew update`
