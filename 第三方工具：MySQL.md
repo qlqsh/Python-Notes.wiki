@@ -15,6 +15,18 @@
 | UPDATE table_name SET 参量名=新值 WHERE 范围条件 | 更新数据 |
 | SELECT * FROM table_name WHERE 范围条件 | 查找数据 |
 
+## 高级操作
+
+### 索引
+
+建立特定索引，用来快速检索数据中的数据。
+
+#### 实例
+> | id  | word | definition |
+> | --- | ---  | ---------- |
+> | 200 | cat  | A small furry animal that says meow |
+> `CREATE INDEX definition ON dictionary(id, definition(15));` 创建一个查询definition字段前16个字符的智能索引。
+
 
 ## 安装MySQL
 * 确保brew最新：`brew doctor` 或 `brew update`
