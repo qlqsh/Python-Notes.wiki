@@ -3,8 +3,8 @@
 ## SQL常用命令
 |命令|描述|
 |---|---|
-| 显示所有数据库 | 描述 |
-| 创建数据库    | 描述 |
+| SHOW DATABASES | 显示所有数据库 |
+| CREATE DATABASE name | 建立数据库 |
 
 ## 安装MySQL
 * 确保brew最新：`brew doctor` 或 `brew update`
