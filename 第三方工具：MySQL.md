@@ -25,7 +25,8 @@
 > | id  | word | definition |
 > | --- | ---  | ---------- |
 > | 200 | cat  | A small furry animal that says meow |
-> `CREATE INDEX definition ON dictionary(id, definition(15));` 创建一个查询definition字段前16个字符的智能索引。
+
+`CREATE INDEX definition ON dictionary(id, definition(15));` 创建一个查询definition字段前16个字符的智能索引。
 
 
 ## 安装MySQL
