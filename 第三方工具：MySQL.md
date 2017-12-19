@@ -4,11 +4,16 @@
 |命令|描述|
 |---|---|
 | SHOW DATABASES | 显示所有数据库 |
-| CREATE DATABASE name | 建立数据库 |
-| USE name | 使用数据库 |
+| CREATE DATABASE database_name | 建立数据库 |
+| USE database_name | 使用数据库 |
 | SHOW TABLES | 显示当前数据的所有表 |
-| CREATE TABLE name(参数) | 建立表 |
-| DROP TABLE name | 删除表 |
+| CREATE TABLE table_name(参数) | 建立表 |
+| DESCRIBE table_name | 查看表结构 |
+| DROP TABLE table_name | 删除表 |
+| INSERT INTO table_name(参量名...) VALUES(对应的值...) | 插入数据 |
+| DELETE FROM table_name WHERE 范围条件 | 删除数据 |
+| UPDATE table_name SET 参量名=新值 WHERE 范围条件 | 更新数据 |
+| SELECT * FROM table_name WHERE 范围条件 | 查找数据 |
 
 
 ## 安装MySQL
