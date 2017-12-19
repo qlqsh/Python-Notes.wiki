@@ -31,6 +31,11 @@
 > Remove test database and access to it? (Press y|Y for Yes, any other key for No) : y
 7. 最后：
 > Reload privilege tables now? (Press y|Y for Yes, any other key for No) : y
+8. 设置数据库、表支持Unicode字符。可**支持中文**。会增加数据库占用空间。
+    ALTER DATABASE scraping CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
+    ALTER TABLE pages CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+    ALTER TABLE pages CHANGE title title VARCHAR(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+    ALTER TABLE pages CHANGE content content VARCHAR(10000) CHARACTER SET utf8mb4 CO LLATE utf8mb4_unicode_ci;
 
 ### MySQL常用操作
 * 登录mysql：`mysql -u root -p`
@@ -42,12 +47,6 @@
 
 ### Python的安装MySQL驱动
 最新2.1.6需要额外`C++ library`，可以偷懒：`pip3 install mysql-connector==2.1.4`
-
-### 设置数据库、表支持Unicode字符。可支持中文。会增加数据库占用空间。
-    ALTER DATABASE scraping CHARACTER SET = utf8mb4 COLLATE = utf8mb4_unicode_ci;
-    ALTER TABLE pages CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-    ALTER TABLE pages CHANGE title title VARCHAR(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
-    ALTER TABLE pages CHANGE content content VARCHAR(10000) CHARACTER SET utf8mb4 CO LLATE utf8mb4_unicode_ci;
 
 ## 删除MySQL
 * `brew uninstall mysql`
