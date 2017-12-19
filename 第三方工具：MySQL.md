@@ -31,3 +31,18 @@
 > Remove test database and access to it? (Press y|Y for Yes, any other key for No) : y
 7. 最后：
 > Reload privilege tables now? (Press y|Y for Yes, any other key for No) : y
+
+### MySQL常用操作
+* 登录mysql：`mysql -u root -p`
+* 检查编码：`show variables like '%char%'`
+* 退出mysql：`exit;` `quit;` `\q;`
+* 退出mysql服务：`mysql.server stop`
+* 重启mysql服务：`mysql.server restart`
+* 修改密码：`mysqladmin -u用户名 -p旧密码 password 新密码`
+
+## 删除MySQL
+* `brew uninstall mysql`
+* `brew cleanup`
+* `launchctl unload -w ~/Library/LaunchAgents/com.mysql.mysqld.plist`
+* `rm ~/Library/LaunchAgents/com.mysql.mysqld.plist`
+* `sudo rm -rf /usr/local/var/mysql`
