@@ -6,12 +6,13 @@
 * 启动mysql服务：`mysql.server start`
 
 ### 初始设置
-1. 运行配置：mysql_secure_installation
-2. 设置密码：Press y|Y for Yes, any other key for No: y
+1. 运行配置：`mysql_secure_installation`
+2. 设置密码：
+> Press y|Y for Yes, any other key for No: y
 3. 密码强度设置：
 
-    LOW    Length >= 8
-    MEDIUM Length >= 8, numeric, mixed case, and special characters
+> LOW    Length >= 8
+> MEDIUM Length >= 8, numeric, mixed case, and special characters
 > STRONG Length >= 8, numeric, mixed case, special characters and dictionary file
 > Please enter 0 = LOW, 1 = MEDIUM and 2 = STRONG: 1
 > 密码：xxxx 
