@@ -5,7 +5,10 @@
 * `csv.writer()` 写csv文件。
 * `csv.writer().writerow()` 写一行数据到csv文件。
 * `close()` 关闭文件。
+* `cvs.reader()` 读取csv流。返回为列表格式。
+* `cvs.DictReader()` 读取csv流。返回为字典格式。
 
 ## 实例
 * [建立csv文件](https://github.com/qlqsh/Python-Notes/blob/master/csv/csv_test_1.py)
 * [将HTML表格数据写入csv文件](https://github.com/qlqsh/Python-Notes/blob/master/csv/csv_test_2.py)
+* [读取网络csv文件](https://github.com/qlqsh/Python-Notes/blob/master/csv/csv_test_3.py)
