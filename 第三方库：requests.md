@@ -1,9 +1,11 @@
 基于urllib的网络处理库。简单好用。
 
 # 常用方法
-* `requests.post()` 提交信息到指定URL。
-* `requests.Session()` 用session的方式跟踪用户。与`requests`用法一样。方法、参数都一样用。
-* `text` 提交信息后返回的html内容。
+* `r = requests.post()` 提交信息到指定URL。
+* `s = requests.Session()` 用session的方式跟踪用户。与`requests`用法一样。方法、参数都一样用。比如：`r = s.post()`
+* `r.text` 字符串形式的响应内容。会根据头信息里的编码自动解码。
+* `r.content` 字节形式的响应内容。会自动解码`gzip`和`deflate`压缩。
+* `r.json()` 返回`json`内容，`requests`提供内置`json`解释器。
 
 # 方法细节
 ### post(url, data=None, json=None, **kwargs)
