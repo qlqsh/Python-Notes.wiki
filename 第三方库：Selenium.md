@@ -1,1 +1,34 @@
 在`Python`里用`Selenium`执行`JavaScript`。
+
+# 常用导入
+`from selenium import webdriver` 驱动
+`from selenium.webdriver.common.by import By` 定位器
+`from selenium.webdriver.support.ui import WebDriverWait` 驱动等待
+`from selenium.webdriver import expected_conditions as EC` 出现情况
+
+# 常用方法
+* `driver = webdriver.PhantomJS(executable_path)='PhantomJS地址安装'` 初始化驱动。
+* `driver.get("http://xxx")` 获取网站页面。
+* `driver.find_element_by_id('content')` 获取`id='content'`的元素。如果是`elements`则是同样特征的多个元素。
+* `driver.find_element_by_id('content').text` 获取`id='content'`的元素的文本。
+* `driver.find_element_by_css_selector("#content")` 获取`css`里名称是`#content`的元素。
+* `driver.find_element_by_tag_name("div")` 获取标签名称是`div`的元素。
+* `driver.page_source` 源码字符串。html页面。
+* `driver.close()` 关闭驱动。
+* `WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, "loadedButton")))` 等待10秒，直到出现"ID"是"loadedButton"的按钮。
+
+# 方法细节
+
+## By
+* `By.ID` 定位`ID`
+* `By.CLASS_NAME` 定位`class`
+* `By.CSS_SELECTOR` 通过CSS的`class(#idName)`、`id(.className)`、`tag(tagName)`属性查找元素。
+* `By.LINK_TEXT` 通过链接文字查找。比如：`(By.LINK_TEXT, "Next")`，链接文字是`Next`的链接。
+* `By.PARTIAL_LINK_TEXT` 与`LINK_TEXT`类似，只是通过部分链接文字来查找。
+* `By.NAME` 标签的`name`属性查找。
+* `By.TAG_NAME` 通过标签名称查找。
+* `By.XPATH` 通过XPath表达式匹配。
+> 1. 根节点和非根节点
+> 2. 通过属性选择节点
+> 3. 通过位置选择节点
+> 4. 星号（*）匹配任意字符或节点，可以在不同条件下使用
