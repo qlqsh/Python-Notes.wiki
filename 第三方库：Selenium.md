@@ -1,10 +1,10 @@
 在`Python`里用`Selenium`执行`JavaScript`。
 
 # 常用导入
-`from selenium import webdriver` 驱动
-`from selenium.webdriver.common.by import By` 定位器
-`from selenium.webdriver.support.ui import WebDriverWait` 驱动等待
-`from selenium.webdriver import expected_conditions as EC` 出现情况
+* `from selenium import webdriver` 驱动
+* `from selenium.webdriver.common.by import By` 定位器
+* `from selenium.webdriver.support.ui import WebDriverWait` 驱动等待
+* `from selenium.webdriver import expected_conditions as EC` 出现情况
 
 # 常用方法
 * `driver = webdriver.PhantomJS(executable_path)='PhantomJS地址安装'` 初始化驱动。
@@ -29,6 +29,15 @@
 * `By.TAG_NAME` 通过标签名称查找。
 * `By.XPATH` 通过XPath表达式匹配。
 > 1. 根节点和非根节点
+> * `/div` 选择`div`节点，只有当它是文档的根节点时
+> * `//div` 选择文档中所有的`div`节点（包括非根节点）
 > 2. 通过属性选择节点
+> * `//@href` 选择带`href`属性的所有节点
+> * `//a[@href='http://google.com]` 选择页面中所有指向Google网站的链接
 > 3. 通过位置选择节点
+> * `//a[3]` 选择文档中的第三个链接
+> * `//table[last()]` 选择文档中的最后一个表
+> * `//a[position() < 3]` 选择文档中的前三个链接
 > 4. 星号（*）匹配任意字符或节点，可以在不同条件下使用
+> * `//table/tr/*` 选择所有表格行`tr`标签的所有的子节点
+> * `//div[@*]` 选择带人意属性的所有`div`标签
