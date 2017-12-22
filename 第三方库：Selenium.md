@@ -41,3 +41,8 @@
 > 4. 星号（*）匹配任意字符或节点，可以在不同条件下使用
 > * `//table/tr/*` 选择所有表格行`tr`标签的所有的子节点
 > * `//div[@*]` 选择带人意属性的所有`div`标签
+
+# 实例
+* [等待页面完全加载](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_1.py)
+* [通过检查某个元素是否存在，以确定页面是否已完全加载](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_2.py)
+* [重定向页面获取](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_3.py)
