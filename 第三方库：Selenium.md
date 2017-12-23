@@ -16,6 +16,10 @@
 * `driver.page_source` 源码字符串。html页面。
 * `driver.close()` 关闭驱动。
 * `WebDriverWait(driver, 10).until(EC.presence_of_element_located((By.ID, "loadedButton")))` 等待10秒，直到出现"ID"是"loadedButton"的按钮。
+* `driver.implicitly_wait(n)` 等待n秒
+* `driver.get_cookies()` 获取cookies
+* `driver.delete_all_cookies()` 删除所有cookies
+* `driver.add_cookie(cookie)` 添加cookies
 
 # 方法细节
 
