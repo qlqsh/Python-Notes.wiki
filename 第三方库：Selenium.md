@@ -51,3 +51,4 @@
 * [通过检查某个元素是否存在，以确定页面是否已完全加载](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_2.py)
 * [重定向页面获取](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_3.py)
 * [设置cookies](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_4.py)
+* [爬虫陷阱](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_5.py)
