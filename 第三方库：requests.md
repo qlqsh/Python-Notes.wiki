@@ -33,3 +33,4 @@
 * [使用cookie跟踪用户](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_3.py)
 * [使用session跟踪用户](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_4.py)
 * [使用HTTP认证](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_5.py)
+* [设置headers模拟浏览器](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_6.py)
