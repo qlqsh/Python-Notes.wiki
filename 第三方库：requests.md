@@ -23,7 +23,7 @@
 ### 返回
 * `text` html内容
 * `status_code` 状态码
-* `cookies` 状态信息
+* `cookies` 用户状态信息
 
 ### 异常
 
