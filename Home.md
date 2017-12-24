@@ -11,8 +11,3 @@
 ## 第三方工具
 
 * [Scrapy](https://github.com/qlqsh/Python-Notes/wiki/第三方工具：Scrapy) 爬虫工具。
-```html
-<html>
-<p>aaaa</p>
-</html>
-```
