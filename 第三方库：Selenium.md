@@ -20,6 +20,11 @@
 * `driver.get_cookies()` 获取cookies
 * `driver.delete_all_cookies()` 删除所有cookies
 * `driver.add_cookie(cookie)` 添加cookies
+* `element.click()` 点击网页元素
+* `element.click_and_hold()` 点击并按住网页元素
+* `element.release()` 释放
+* `element.double_click()` 双击网页元素
+* `element.send_keys_to_element(string)` 字符串发送给网页元素（比如：字段）。
 
 # 方法细节
 
