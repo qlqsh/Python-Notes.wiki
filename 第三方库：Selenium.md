@@ -57,3 +57,4 @@
 * [重定向页面获取](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_3.py)
 * [设置cookies](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_4.py)
 * [爬虫陷阱](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_5.py)
+* [操作HTML页面元素（提交表单）](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_6.py)
