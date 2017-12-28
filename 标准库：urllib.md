@@ -1,9 +1,8 @@
 Python 网络（HTTP、HTTPS、FTP等）处理库。
 
 # 常用方法
-
-- urllib.request.urlopen()
-- urllib.parse.quote()
+* `urllib.request.urlopen()` 打开一个URL，获取内容。
+* `urllib.parse.quote()` 转换字符串。主要用于将URL中的特殊字符（比如：中文）转换为ASCII字符串。
 
 # 方法细节
 
@@ -47,4 +46,3 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 * `safe` 不参与转换的字符。参数可用范围：`;` `/` `?` `:` `@` `&` `=` `+` `$` `,`
 * `encoding` 编码。默认`utf-8`。
 * `errors`
-
