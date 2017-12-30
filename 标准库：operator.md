@@ -15,3 +15,7 @@
     >>> getcount = operator.itemgetter(1)
     >>> sorted(inventory, key=getcount)
     [('orange', 1), ('banana', 2), ('apple', 3), ('pear', 5)]
+
+"""html
+<html></html>
+"""
