@@ -11,7 +11,7 @@
 # 常用方法
 
 ## webdriver方法
-* `driver = webdriver.PhantomJS(executable_path)='PhantomJS地址安装'` 初始化驱动。
+* `driver = webdriver.PhantomJS(executable_path='PhantomJS地址安装')` 初始化驱动。
 * `driver.get("http://xxx")` 获取网站页面。
 * `driver.find_element_by_id('content')` 获取`id='content'`的元素。如果是`elements`则是同样特征的多个元素。
 * `driver.find_element_by_id('content').text` 获取`id='content'`的元素的文本。
@@ -73,3 +73,13 @@
 * [截屏](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_7.py)
 * [拖动操作](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_8.py)
 * [拖动操作测试](https://github.com/qlqsh/Python-Notes/blob/master/Selenium/selenium_test_9.py)
+* [注册、自动识别验证码](https://github.com/qlqsh/Python-Notes/blob/master/other/tesseract_test_3.py)
+
+# 常用驱动
+## phantomjs（没有GUI的浏览器）
+* 安装 `brew install phantoms`
+* 使用 `webdriver.PhantomJS(executable_path="/usr/local/Cellar/phantomjs/2.1.1/bin/phantomjs")`
+
+## Safari（Mac系统自带浏览器）
+* 使用（需要Safari设置“允许远程自动化”） `webdriver.Safari()`
+* [可以使用Safari插件方式运行](http://blog.csdn.net/youxiansanren/article/details/48624709)
