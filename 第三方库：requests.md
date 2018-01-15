@@ -7,6 +7,8 @@
 * `r.text` 字符串形式的响应内容。会根据头信息里的编码自动解码。
 * `r.content` 字节形式的响应内容。会自动解码`gzip`和`deflate`压缩。
 * `r.json()` 返回`json`内容，`requests`提供内置`json`解释器。
+* `r.status_code` 状态码。
+* `r.status_code == requests.codes.ok` 状态码与内置状态码进行比对。
 
 # 方法细节
 ### post(url, data=None, json=None, **kwargs)
@@ -35,3 +37,4 @@
 * [使用session跟踪用户](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_4.py)
 * [使用HTTP认证](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_5.py)
 * [设置headers模拟浏览器](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_6.py)
+* [下载文件流](https://github.com/qlqsh/Python-Notes/blob/master/requests/requests_test_7.py)
