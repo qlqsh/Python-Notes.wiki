@@ -9,6 +9,7 @@
 * `r.json()` 返回`json`内容，`requests`提供内置`json`解释器。
 * `r.status_code` 状态码。
 * `r.status_code == requests.codes.ok` 状态码与内置状态码进行比对。
+* `r.encoding` 编码。
 
 # 方法细节
 ### post(url, data=None, json=None, **kwargs)
