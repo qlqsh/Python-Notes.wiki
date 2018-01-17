@@ -24,6 +24,7 @@
 * `driver.delete_all_cookies()` 删除所有cookies
 * `driver.add_cookie(cookie)` 添加cookies
 * `driver.get_screenshot_as_file(path)` 获取截屏到指定路径
+* `driver.switch_to.frame("")` 去到指定iframe
 
 ## element方法
 
