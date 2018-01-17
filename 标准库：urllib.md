@@ -3,6 +3,7 @@ Python 网络（HTTP、HTTPS、FTP等）处理库。
 # 常用方法
 * `urllib.request.urlopen()` 打开一个URL，获取内容。
 * `urllib.parse.quote()` 转换字符串。主要用于将URL中的特殊字符（比如：中文）转换为ASCII字符串。
+* `urllib.parse.urljoin()` 用于将相对地址转换为绝对地址。
 
 # 方法细节
 
