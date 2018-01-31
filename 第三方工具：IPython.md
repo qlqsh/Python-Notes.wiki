@@ -1,11 +1,16 @@
 Python Shell 交互环境。非常强大、便利、直观。
 
 ## 初始配置
-`brew install ipython` 安装
-`ipython` 当前目录启动ipython。
-`ipython -pylab` Pylab模式启动IPython，可以绘制图片。 
+* `brew install ipython` 安装
+* `ipython` 当前目录启动ipython。
+* `ipython -pylab` Pylab模式启动IPython，可以绘制图片。 
 
-## 
+## IPython辅助（Tab键）
+* `an<Tab>` 文件自动完成
+* `b.<Tab>` 内置函数列表
+* `b?` 显示通用信息
+* `b??` 显示源代码
+* `np.*load*?` 通配符匹配。>>> np.load np.loads ...
 
 ## 键盘命令
 | 命令             | 描述 |
@@ -23,7 +28,24 @@ Python Shell 交互环境。非常强大、便利、直观。
 | Ctrl-b          | 将光标向后移动一个字符 |
 | Ctrl-L          | 清屏 |
 
-
+## 常用IPython魔术命令
+| 魔术命令 | 描述 |
+| ------- | --- |
+| %quickref           | 显示IPython的快速参考。 |
+| %magic              | 显示所有魔术命令的详细文档。 |
+| %debug              | 从最新的异常跟踪的底部进入交互式调试器。 |
+| %hist               | 打印命令的输入(可选输出)历史。 |
+| %pdb                | 在异常发生后自动进入调试器。 |
+| %paste              | 执行剪贴板中的Python代码。 |
+| %cpaste             | 打开一个特殊提示符以便手工粘贴待执行的Python代码。 |
+| %reset              | 删除interactive命名空间中的全部变量/名称。 |
+| %page OBJECT        | 通过分页器打印输出OBJECT。 |
+| %run script.py      | 在IPython中执行一个Python脚本文件。 |
+| %prun statement     | 通过cProfile执行statement，并打印分析器的输出结果。 |
+| %time statement     | 报告statement的执行时间。 |
+| %timeit statement   | 多次执行statement以计算系综平均执行时间。对那些执行时间非常小的代码很有用。 |
+| %who %who_ls %whos  | 显示interactive命名空间中定义的变量，信息级别/冗余度可变。 |
+| %xdel variable      | 删除variable，并尝试清除其在IPython中的对象上的一切引用。 |
 
 ## 配置
 `!ipython profile create` 建立默认配置文件。
