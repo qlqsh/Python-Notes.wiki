@@ -68,6 +68,23 @@ Python Shell 交互环境。非常强大、便利、直观。
 | %dhist                  | 打印目录访问历史。 |
 | %env                    | 以dict形式返回系统环境变量。 |
 
+## IPython调试器（ipdb）命令
+| 命令 | 描述 |
+| --- | --- |
+| h(elp)                      | 显示命令列表。 |
+| help command                | 显示command的文档。 |
+| c(ontinue)                  | 恢复程序的执行。 |
+| q(uit)                      | 退出调试器，不再执行任何代码。 |
+| b(reak) number              | 在当前文件的第number行设置一个断点。 |
+| b path/to/file.py:number    | 在指定文件的第number行设置一个断点。 |
+| s(tep)                      | 单步进入函数调用。 |
+| n(ext)                      | 执行当前行，并前进到当前级别的下一行。 |
+| u(p)/d(own)                 | 在函数调用栈中向上或向下移动。 |
+| a(rgs)                      | 显示当前函数的参数。 |
+| debug statement             | 在新的（递归）调试器中调用语句statement。 |
+| l(ist) statement            | 显示当前行，以及当前栈级别上的上下文参考代码。 |
+| w(here)                     | 打印当前位置的完整栈跟踪（包括上下文参考代码）。 |
+
 ## 配置
 * `!ipython profile create` 建立默认配置文件。
 * `.ipython > profile_default > ipython_config.py` 默认配置文件位置。
@@ -76,5 +93,6 @@ Python Shell 交互环境。非常强大、便利、直观。
 * `pip3 install line-profiler` IPython扩展，可以对一个或多个函数进行逐行性能分析。
 * `c.TerminalIPythonApp.extensions = ['line_profiler']` 配置IPython第三方类库。
 
-
-## jupyter notebook
+## jupyter notebook（交互式笔记本）
+* `sudo pip3 install jupyter` 安装
+* `jupyter notebook` 启动
