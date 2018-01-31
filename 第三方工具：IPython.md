@@ -11,6 +11,7 @@ Python Shell 交互环境。非常强大、便利、直观。
 * `b?` 显示通用信息
 * `b??` 显示源代码
 * `np.*load*?` 通配符匹配。>>> np.load np.loads ...
+* `!变量名` 当前变量信息。
 
 ## 键盘命令
 | 命令             | 描述 |
@@ -47,13 +48,33 @@ Python Shell 交互环境。非常强大、便利、直观。
 | %who %who_ls %whos  | 显示interactive命名空间中定义的变量，信息级别/冗余度可变。 |
 | %xdel variable      | 删除variable，并尝试清除其在IPython中的对象上的一切引用。 |
 
+* `%python3 -m cProfile -s cumulative xxx.py` 计算整个程序各函数的执行时间。
+* `%prun %run -p` 分析任意代码块的性能。
+* `%lprun -f add_and_sum add_and_sum(x, y)` 逐行分析。
+> `%prun(cProfile)`做“宏观的”性能分析。`%lprun(line_profiler)`做“微观的”性能分析。
+
+## 跟系统相关的IPython魔术命令
+| 魔术命令 | 描述 |
+| ------- | --- |
+| !cmd                    | 在系统shell中执行cmd。 |
+| output=!cmd args        | 执行cmd，并将stdout存放在output中。 |
+| %alias alias_name cmd   | 为系统shell命令定义别名。 |
+| %bookmark               | 使用IPython的目录书签系统。 |
+| %cd directory           | 将系统工作目录更改为directory。 |
+| %pwd                    | 返回系统的当前工作目录。 |
+| %pushd directory        | 将当前目录入栈，并转向目标目录。 |
+| %popd                   | 弹出栈顶目录，并转向该目录。 |
+| %dirs                   | 返回一个含有当前目录栈的列表。 |
+| %dhist                  | 打印目录访问历史。 |
+| %env                    | 以dict形式返回系统环境变量。 |
+
 ## 配置
-`!ipython profile create` 建立默认配置文件。
-`.ipython > profile_default > ipython_config.py` 默认配置文件位置。
+* `!ipython profile create` 建立默认配置文件。
+* `.ipython > profile_default > ipython_config.py` 默认配置文件位置。
 
 ### 配置第三方
-`pip3 install line-profiler` IPython扩展，可以对一个或多个函数进行逐行性能分析。
-`c.TerminalIPythonApp.extensions = ['line_profiler']` 配置IPython第三方类库。
+* `pip3 install line-profiler` IPython扩展，可以对一个或多个函数进行逐行性能分析。
+* `c.TerminalIPythonApp.extensions = ['line_profiler']` 配置IPython第三方类库。
 
 
 ## jupyter notebook
