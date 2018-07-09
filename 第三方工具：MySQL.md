@@ -67,7 +67,7 @@
     ALTER TABLE pages CHANGE content content VARCHAR(10000) CHARACTER SET utf8mb4 CO LLATE utf8mb4_unicode_ci;
 
 ### MySQL 8.0会报一个密码设置的错误。由于MySQL使用了新的身份认证插件。解决方式如下：
-1. `/etc/`目录下建立`my.cnf`文件，文件内容：
+1. `/etc/`或`/usr/local/etc/`目录下建立`my.cnf`文件，文件内容：
 ```
 [mysqld]
 default_authentication_plugin=mysql_native_password
