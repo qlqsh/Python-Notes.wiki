@@ -66,6 +66,15 @@
     ALTER TABLE pages CHANGE title title VARCHAR(200) CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
     ALTER TABLE pages CHANGE content content VARCHAR(10000) CHARACTER SET utf8mb4 CO LLATE utf8mb4_unicode_ci;
 
+### MySQL 8.0会报一个密码设置的错误。由于MySQL使用了新的身份认证插件。解决方式如下：
+1. `/etc/`目录下建立`my.cnf`文件，文件内容：
+```
+[mysqld]
+default_authentication_plugin=mysql_native_password
+```
+2. MySQL下执行：
+`ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY '新密码';`
+
 ### MySQL常用操作
 * 登录mysql：`mysql -u root -p`
 * 检查编码：`show variables like '%char%'`
